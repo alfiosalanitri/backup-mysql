@@ -102,7 +102,7 @@ if [ $DELETION_DAYS_NUMBER -gt 0 ]; then
   printf "[${GREEN}${ICON_OK}${NOCOLOR}] Old backup files deleted with success.\n\n"
 fi
 END_TIME=$(date +%s)
-ELAPSED=$(( end_time - start_time ))
+ELAPSED=$(( END_TIME - START_TIME ))
 printf "Backup date: $(date)\n"
 printf "Backup time elapsed: $ELAPSED seconds.\n"
 exit 0
